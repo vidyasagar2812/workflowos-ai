@@ -1,12 +1,6 @@
-import os
-
-from dotenv import load_dotenv
-
 from calc import add
+from config import WORKFLOWOS_NAME
 from services.workflow_service import create_workflow
-
-
-load_dotenv()
 
 
 def main():
@@ -18,8 +12,7 @@ def main():
     message = create_workflow()
     print(message)
 
-    workflow_name = os.getenv("WORKFLOWOS_NAME")
-    print(workflow_name)
+    print(WORKFLOWOS_NAME)
 
 
 if __name__ == "__main__":
